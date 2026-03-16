@@ -1,4 +1,4 @@
-SQL DATA Analysis Practice
+SQL Data Analysis Practice
 
 This project contains practice SQL queries used to analyze sample dataset of food delivery orders.
 
