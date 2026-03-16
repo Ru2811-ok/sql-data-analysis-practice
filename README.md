@@ -15,3 +15,5 @@ Skills practiced:
 -ORDER BY
 
 The goal of this project was to practice extracting insights from structured data.
+
+Project updated – SQL queries for sales data analysis.
